@@ -1,0 +1,32 @@
+{
+  "date": "2026-11-01",
+  "theme_version": "2.3",
+  "plugin_version": "2.3.0",
+  "source_files_match_export": true,
+  "records": {
+    "page": 9,
+    "post": 15,
+    "va_car": 50
+  },
+  "import_notice": {
+    "created": 0,
+    "existing": 74,
+    "categories_applied": 15
+  },
+  "update_notice": {
+    "articles_updated": 18,
+    "cars_updated": 50
+  },
+  "export_sources": 12,
+  "export_photos": 120,
+  "guest_home": {
+    "cards": 2,
+    "images_loaded": 2,
+    "h1": 1
+  },
+  "guest_catalog": 50,
+  "filter_bmw_max_4000000_prices": [
+    2450000,
+    3970000
+  ]
+}

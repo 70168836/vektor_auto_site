@@ -1,0 +1,4 @@
+<?php get_header(); ?>
+<?php if(is_404()): ?><h1>Страница не найдена</h1><a href="<?php echo esc_url(home_url('/')); ?>">На главную</a>
+<?php elseif(is_singular()): while(have_posts()): the_post(); ?><article class="article"><p class="eyebrow">Вектор Авто · Москва</p><h1><?php the_title(); ?></h1><?php if(has_post_thumbnail()) the_post_thumbnail('large'); ?><?php the_content(); ?></article><?php endwhile; else: ?>
+<h1><?php echo is_search()?'Результаты поиска':esc_html(get_the_archive_title()); ?></h1><div class="grid"><?php while(have_posts()):the_post(); ?><article class="card"><h2><a href="<?php the_permalink(); ?>"><?php the_title(); ?></a></h2><?php the_excerpt(); ?></article><?php endwhile; ?></div><?php the_posts_pagination(); ?><?php endif; get_footer(); ?>

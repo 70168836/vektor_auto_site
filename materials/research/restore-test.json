@@ -1,0 +1,544 @@
+{
+  "date": "2026-11-01T10:31:50.636Z",
+  "environment": "WordPress Playground; PHP WASM; SQLite (production uses MySQL)",
+  "first": {
+    "initial": {
+      "created": 74,
+      "existing": 0,
+      "categories_applied": 15,
+      "errors": []
+    },
+    "repeat": {
+      "created": 0,
+      "existing": 74,
+      "categories_applied": 15,
+      "errors": []
+    },
+    "repairs": {
+      "articles_updated": 18,
+      "cars_updated": 50,
+      "errors": []
+    }
+  },
+  "initialInspection": {
+    "wordpress": "7.0.2",
+    "php": "8.4.25",
+    "counts": {
+      "page": 10,
+      "post": 16,
+      "va_car": 50
+    },
+    "categories": {
+      "Uncategorized": 1,
+      "Выбор автомобиля": 5,
+      "Проверка перед покупкой": 5,
+      "Эксплуатация": 5
+    },
+    "photos": 120,
+    "missing_photos": 0
+  },
+  "invalid": {
+    "repair_rejected": true,
+    "import_rejected": true,
+    "no_partial_write": true,
+    "post_count_unchanged": true
+  },
+  "scenarios": {
+    "catalog_cards": 50,
+    "filtered_cards": 2,
+    "filter_2450000": true,
+    "filter_3970000": true
+  },
+  "export": {
+    "files": [
+      "theme/vektor-auto/header.php",
+      "theme/vektor-auto/footer.php",
+      "theme/vektor-auto/index.php",
+      "theme/vektor-auto/front-page.php",
+      "theme/vektor-auto/functions.php",
+      "theme/vektor-auto/style.css",
+      "plugin/vektor-core/data-tools.php",
+      "plugin/vektor-core/export.php",
+      "plugin/vektor-core/import.php",
+      "plugin/vektor-core/update.php",
+      "plugin/vektor-core/vektor-core.php",
+      "plugin/vektor-core/data.json"
+    ],
+    "media_files": 120,
+    "records": 76
+  },
+  "routes": [
+    {
+      "path": "/auto/lexus-rx/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/lexus-es/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/honda-cr-v/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/honda-civic/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/nissan-juke/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/nissan-x-trail/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/nissan-qashqai/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/mazda-cx-5/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/mazda-6/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/mazda-3/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/audi-q5/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/audi-a6/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/audi-a4/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/audi-a3/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/volkswagen-golf/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/volkswagen-tiguan/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/volkswagen-passat/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/volkswagen-polo/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/renault-arkana/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/renault-sandero/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/renault-logan/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/skoda-kodiaq/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/skoda-superb/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/skoda-rapid/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/hyundai-creta/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/hyundai-santa-fe/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/hyundai-tucson/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/hyundai-elantra/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/kia-k5/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/kia-sorento/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/kia-sportage/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/kia-ceed/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/mercedes-benz-gla/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/mercedes-benz-glc/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/mercedes-benz-e-200/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/bmw-x5/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/bmw-x3/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/bmw-x1/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/bmw-520i/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/toyota-land-cruiser-prado/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/toyota-highlander/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/toyota-corolla/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/2026/10/30/storage/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/2026/10/30/costs/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/2026/10/30/season/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/2026/10/30/maintenance-log/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/2026/10/30/first-service/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/2026/10/30/questions/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/2026/10/30/diagnostics/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/2026/10/30/test-drive/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/2026/10/30/service-history/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/2026/10/30/inspection/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/2026/10/30/compare/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/2026/10/30/mileage/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/2026/10/30/body/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/2026/10/30/budget/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/2026/10/30/choice/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/kia/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/bmw/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/toyota/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/guide/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/contacts/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/about/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/catalog/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/renault-duster/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/skoda-octavia/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/hyundai-solaris/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/kia-rio/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/mercedes-c180/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/bmw-320i/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/toyota-rav4/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/auto/toyota-camry/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    },
+    {
+      "path": "/mercedes-benz/",
+      "status": 200,
+      "h1": 1,
+      "fatal": false
+    }
+  ],
+  "home": {
+    "status": 200,
+    "cards": 2,
+    "hasSearch": true
+  },
+  "roundtrip": {
+    "created": 74,
+    "existing": 2,
+    "categories_applied": 16,
+    "errors": []
+  },
+  "roundtripInspection": {
+    "wordpress": "7.0.2",
+    "php": "8.4.25",
+    "counts": {
+      "page": 10,
+      "post": 16,
+      "va_car": 50
+    },
+    "categories": {
+      "Uncategorized": 1,
+      "Выбор автомобиля": 5,
+      "Проверка перед покупкой": 5,
+      "Эксплуатация": 5
+    },
+    "photos": 120,
+    "missing_photos": 0
+  }
+}
